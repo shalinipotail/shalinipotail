@@ -66,5 +66,4 @@ Lightweight ML workflows for wearable and edge-based healthcare applications.
 ## Connect
 
 - LinkedIn: www.linkedin.com/in/shalinipotail
-- Portfolio: https://shalinipotail.github.io
 - Email: shalinipotail@gmail.com
