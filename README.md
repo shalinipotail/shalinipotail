@@ -1,68 +1,70 @@
 <h1 align="center">Shalini Potail</h1>
 
 <p align="center">
-  <strong>AI/ML Python Developer | Biomedical AI Researcher</strong>
+AI/ML Python Developer | Biomedical AI Researcher | TinyML and Healthcare AI
 </p>
 
 <p align="center">
-  Healthcare AI • TinyML • Biomedical Signal Processing • Document Intelligence • RAG Applications
+Building AI systems for healthcare, biomedical signals, document intelligence, and edge devices.
 </p>
 
 ---
 
-## About Me
+## About
 
-I am an AI/ML Python Developer and Biomedical AI researcher focused on healthcare AI, biomedical signal processing, TinyML, and intelligent document processing. My work connects machine learning with real-world healthcare applications, including wearable monitoring, cuffless blood pressure estimation, and AI-powered document retrieval.
+I work on AI/ML applications that connect healthcare data, biomedical signals, and intelligent automation. My current focus is cuffless blood pressure estimation using PPG signals, TinyML-based health monitoring, and multimodal biomedical signal analysis using PPG, ECG, and PCG.
 
-## Current Research
-
-- TinyML-based cuffless blood pressure monitoring using PPG signals
-- Multimodal blood pressure estimation using PPG, ECG, and PCG signals
-- Biomedical signal processing for wearable and healthcare AI applications
-- Intelligent document processing using RAG, vector databases, and LLM workflows
+I also build document intelligence and RAG-based systems for extracting, retrieving, and analyzing information from structured and unstructured data.
 
 ---
 
-## Technical Skills
+## Current Focus
 
-| Area | Skills |
-|---|---|
-| Programming | Python, SQL, MATLAB, Java, C++, JavaScript |
-| Machine Learning | Scikit-learn, Classification, Regression, Predictive Analytics, Model Evaluation |
-| Data Science | Pandas, NumPy, SciPy, Matplotlib, EDA, Feature Engineering, Data Preprocessing |
-| Generative AI | LangChain, LangGraph, OpenAI APIs, Prompt Engineering, RAG, Semantic Search |
-| Vector Databases | FAISS, ChromaDB, Embeddings, Contextual Retrieval |
-| Document Intelligence | OCR, PDF Extraction, Document Understanding, Intelligent Data Extraction |
-| Biomedical AI | PPG Signal Analysis, Cuffless BP Estimation, TinyML, Healthcare Analytics |
-| Tools | Git, Docker, Jupyter Notebook, FastAPI, AWS |
+- Cuffless blood pressure estimation using PPG signals
+- Multimodal BP estimation using PPG, ECG, and PCG
+- TinyML and edge AI for resource-constrained devices
+- Biomedical signal processing for healthcare monitoring
+- RAG-based document intelligence systems
 
 ---
 
-## Publications & Research
+## Tech I Work With
 
-**Accepted Conference Paper**  
-TinyML Based Continuous Blood Pressure Monitoring from PPG Signals for Resource-Constrained Devices  
-IEEE ISVLSI 2026
-
-**Manuscript in Progress**  
-Survey on Cuffless Blood Pressure Estimation Using PPG Signals
-
-**Research in Progress**  
-Multimodal Cuffless Blood Pressure Estimation Using PPG, ECG, and PCG Signals
+**Languages:** Python, SQL, MATLAB, Java, C++  
+**Machine Learning:** Scikit-learn, Classification, Regression, Feature Engineering, Model Evaluation  
+**Data Science:** Pandas, NumPy, SciPy, Matplotlib, EDA, Data Preprocessing  
+**Generative AI:** LangChain, LangGraph, OpenAI APIs, RAG, Prompt Engineering  
+**Vector Search:** FAISS, ChromaDB, Embeddings, Semantic Search  
+**Tools:** Git, Jupyter Notebook, FastAPI, Docker, AWS  
 
 ---
 
-## Featured Projects
+## Projects
 
-- Cuffless Blood Pressure Estimation using PPG Signals
-- Intelligent Document Processing and Retrieval System
-- Face Mask Detection using CNN
-- TinyML-Based Healthcare Monitoring Workflows
+**Cuffless Blood Pressure Estimation**  
+Machine learning workflow for estimating blood pressure from PPG signal features.
+
+**Intelligent Document Processing**  
+RAG-based document retrieval system using LangChain, vector databases, and LLM APIs.
+
+**Face Mask Detection**  
+CNN-based image classification project for real-time mask detection.
+
+**TinyML Healthcare Monitoring**  
+Lightweight ML workflows for wearable and edge-based healthcare applications.
+
+---
+
+## Research
+
+- Accepted IEEE ISVLSI 2026 paper on TinyML-based continuous blood pressure monitoring using PPG signals
+- Working on a survey paper on cuffless blood pressure estimation using PPG signals
+- Working on multimodal cuffless BP estimation using PPG, ECG, and PCG signals
 
 ---
 
 ## Connect
 
-- Email: shalinipotail@gmail.com
 - LinkedIn: www.linkedin.com/in/shalinipotail
-- Portfolio: shalinipotail.github.io
+- Portfolio: https://shalinipotail.github.io
+- Email: shalinipotail@gmail.com
