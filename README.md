@@ -12,9 +12,7 @@
 
 ## About Me
 
-I am an AI/ML Python Developer and Biomedical AI researcher with experience in machine learning workflows, healthcare analytics, biomedical signal processing, and intelligent document processing. My work focuses on applying AI/ML to real-world healthcare problems, wearable health monitoring, and resource-constrained edge AI systems.
-
----
+I am an AI/ML Python Developer and Biomedical AI researcher focused on healthcare AI, biomedical signal processing, TinyML, and intelligent document processing. My work connects machine learning with real-world healthcare applications, including wearable monitoring, cuffless blood pressure estimation, and AI-powered document retrieval.
 
 ## Current Research
 
