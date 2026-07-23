@@ -1,11 +1,15 @@
-<h1 align="center">Shalini Potail</h1>
+<h1 align="center">Karthika Potail</h1>
 
 <p align="center">
-AI/ML Python Developer | Biomedical AI Researcher | TinyML and Healthcare AI
+AI/ML Researcher | TinyML & Edge AI | M.S. Computer Engineering, UT Dallas
 </p>
 
 <p align="center">
-Building AI systems for healthcare, biomedical signals, document intelligence, and edge devices.
+Building AI systems for machine learning, edge devices, intelligent retrieval, and continuous health monitoring.
+</p>
+
+<p align="center">
+Also known as Karthika Shalini Potail.
 </p>
 
 ---
