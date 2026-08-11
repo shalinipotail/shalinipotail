@@ -99,7 +99,7 @@ This work focuses on lightweight machine learning for continuous blood pressure 
 
 ## Connect
 
-- LinkedIn: https://www.linkedin.com/in/shalinipotail
+- LinkedIn: www.linkedin.com/in/karthikapotail
 - GitHub: https://github.com/shalinipotail
 - Portfolio: https://shalinipotail.github.io/
-- Email: shalinipotail@gmail.com
+- Email: potailkarthikashalini@gmail.com
